@@ -1,3 +1,5 @@
+Powered by Claude
+
 # GenApp base
 
 The general insurance application is a working COBOL application that you can use to try out different features of
