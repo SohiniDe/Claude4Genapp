@@ -1,3 +1,5 @@
+<!-- Powered by Claude -->
+
 # Installing the general insurance application
 
 The [general insurance application](https://github.com/cicsdev/cics-genapp) is freely available to download from the
