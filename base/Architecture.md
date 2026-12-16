@@ -1,3 +1,5 @@
+<!-- Powered by Claude -->
+
 # Application architecture
 
 The general insurance application is a 3270 application that runs in a single region. The application writes to a VSAM
