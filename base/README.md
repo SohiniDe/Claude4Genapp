@@ -1,4 +1,4 @@
-Powered by Claude
+<!-- Powered by Claude -->
 
 # GenApp base
 
