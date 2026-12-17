@@ -33,4 +33,20 @@ jobs:
       - name: Run Claude Code
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}   
+          show_full_output: true
+          claude_args: --model claude-advantage-assist
+          settings: |
+            {
+              "env": {
+                "ANTHROPIC_BASE_URL": "https://api.servicesessentials.ibm.com",
+                "ANTHROPIC_AUTH_TOKEN": "${{ secrets.ANTHROPIC_API_KEY }}",
+                "ANTHROPIC_MODEL": "claude-advantage-assist",
+                "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
+                "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
+                "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-4-5",
+                "CLAUDE_CODE_SUBAGENT_MODEL": "claude-advantage-assist",
+                "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1"
+              }
+            }
+
