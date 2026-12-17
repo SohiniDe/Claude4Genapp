@@ -1,3 +1,4 @@
+<!-- Powered by Claude -->
 # Testing the general insurance application
 
 To validate that your setup is correct, run the general insurance application using its 3270 interface.
